@@ -45,7 +45,7 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const opacity = 0.2 + scrollFactor * 0.8;
+  const opacity = 0.7 + scrollFactor * 0.3;
   const toggleTheme = () => setTheme(theme === "dark" ? "light" : "dark");
 
   return (

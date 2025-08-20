@@ -1,3 +1,5 @@
+import BookCallButton from "../common/BookCallButton";
+
 export default function Hero() {
   return (
     <section className="relative -mt-1 md:-mt-px flex flex-col items-center justify-center text-center min-h-screen px-6 bg-gradient-to-b from-gray-900 to-gray-800">
@@ -8,12 +10,7 @@ export default function Hero() {
         I help businesses and innovators leverage AI to simplify complexity and unlock new opportunities.
       </p>
       <div className="mt-8 flex space-x-4">
-        <a
-          href="/contact"
-          className="bg-green-600 text-white w-[150px] md:w-[170px] flex items-center justify-center px-6 py-3 rounded-lg text-lg font-medium hover:bg-green-500 transition whitespace-nowrap"
-        >
-          Book a Call
-        </a>
+        <BookCallButton />
         <a
           href="/services"
           className="border border-green-600 text-green-400 w-[150px] md:w-[170px] flex items-center justify-center px-6 py-3 rounded-lg text-lg font-medium hover:bg-green-600 hover:text-white transition whitespace-nowrap"

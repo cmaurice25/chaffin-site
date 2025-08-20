@@ -33,62 +33,6 @@ export default function AboutPage() {
         </Link>
       </section>
 
-      {/* CREDIBILITY SNAPSHOT */}
-      <section className="relative max-w-5xl mx-auto py-12 sm:py-16 px-4 text-center border-t border-white/10 bg-gradient-to-b from-gray-900/20 to-transparent">
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="text-2xl sm:text-3xl font-bold mb-10"
-        >
-          Service Areas
-        </motion.h2>
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: true }}
-          className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3 md:gap-y-16"
-        >
-          <div>
-            <h3 className="text-xl sm:text-2xl font-semibold mb-2">AI & Automation</h3>
-            <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-              Streamlining workflows with custom AI solutions.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-xl sm:text-2xl font-semibold mb-2">Modern Web Development</h3>
-            <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-              Next.js, Tailwind, and scalable architecture.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-xl sm:text-2xl font-semibold mb-2">Business Efficiency</h3>
-            <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-              From manual tasks to fully automated systems.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-xl sm:text-2xl font-semibold mb-2">Proven Results</h3>
-            <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-              Helping businesses grow through technology.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-xl sm:text-2xl font-semibold mb-2">Collaborative Approach</h3>
-            <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-              Working closely with teams to achieve goals.
-            </p>
-          </div>
-          <div>
-            <h3 className="text-xl sm:text-2xl font-semibold mb-2">Client-Centric</h3>
-            <p className="text-gray-400 text-sm sm:text-base leading-relaxed">
-              Tailored solutions that fit your unique needs.
-            </p>
-          </div>
-        </motion.div>
-      </section>
 
       {/* YOUR STORY */}
       <section className="max-w-5xl mx-auto py-16 px-4 md:grid md:grid-cols-2 md:gap-12 md:items-center">
